@@ -1,0 +1,10 @@
+# Jangan upload ke GitHub:
+node_modules/
+.env
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+nusantarapay.db
+.DS_Store
+npm-debug.log
